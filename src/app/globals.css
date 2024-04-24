@@ -1,3 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 @media (prefers-color-scheme: dark) {
   :root {
     --foreground-rgb: 255, 255, 255;
@@ -11,8 +15,7 @@ body {
 }
 
 .contentContainer {
-  min-height: calc(100vh - 75px);
+  /* min-height: calc(100vh - 75px); */
   display: flex;
   align-items: center;
-  background-image: url("/portrait3.png");
 }

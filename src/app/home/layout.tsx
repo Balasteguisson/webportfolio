@@ -3,7 +3,7 @@ import PortfolioNavigation from '@/components/portfolioNavigation'
 import Image from 'next/image'
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="parentLayout">
+    <div className="parentLayout min-w-full">
       <div className="headerDiv">
         <div className="logo">
           <p>Guillermo.</p>

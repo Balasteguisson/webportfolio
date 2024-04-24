@@ -17,7 +17,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={worksans.className}>{children}</body>
+      <body className={`w-full ${worksans.className}`}>{children}</body>
     </html>
   )
 }
