@@ -7,17 +7,17 @@ export default function Aboutme () {
 
     return (
         <div className="min-h-screen flex flex-col md:flex-row mb-16 items-center">
-            <div className="max-w-5xl p-10">
+            <div className="bg-yellow-400 max-w-5xl p-10">
                 <h1 className="text-white text-6xl font-semibold">Hi, Im Guillermo Balastegui</h1> 
                 <h2 className="text-4xl font-medium text-[#00abf0]">Biomedical Software Engineer</h2>
                 <p className='text-white'>{presentacion}</p>
             </div>
-            <div className="w-3/4 max-h-full flex place-content-center min-w-128">
+            <div className="w-3/4 flex place-content-center min-w-180">
                 <Image
                     src="/portrait3.png"
                     alt="Guillermo's portrait."
-                    width={500}
-                    height={500}
+                    width={950}
+                    height={950}
                 />
             </div>
         </div>
