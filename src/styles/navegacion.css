@@ -1,0 +1,5 @@
+.navItemActive,
+.navItem:hover,
+.burgerMenuIcon:hover {
+    color: #00abf0
+}

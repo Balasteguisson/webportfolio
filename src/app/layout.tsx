@@ -17,7 +17,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`w-full ${worksans.className}`}>{children}</body>
+      <body className={`${worksans.className} bg-customBackground-default`}>{children}</body>
     </html>
   )
 }

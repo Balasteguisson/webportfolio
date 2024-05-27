@@ -8,7 +8,7 @@ export default function AboutMe () {
       },
       {
         key: 2,
-        text: "My love affair with technology began early on, and it has only deepened over the years. From the marvels of biomedical engineering to the ever-evolving world of programming and app design, I'm captivated by the possibilities technology brings to our lives."
+        text: "My love affair with technology began early on, and it has only deepened over the years. From the marvels of biomedical engineering to the ever-evolving world of programming and app design, I'm captivated by the possibilities technology å‹brings to our lives."
       },
       {
         key: 3,
@@ -17,8 +17,7 @@ export default function AboutMe () {
       {
         key: 4,
         text: "Academically, I achieved a significant milestone by graduating in Biomedical Engineering at the age of 22. Eager to deepen my knowledge, I pursued a master's degree, completing it at the age of 23. These academic pursuits have not only shaped my professional trajectory but have also fueled my passion for pushing boundaries and embracing challenges."
-      },
-      {
+      },{
         key: 5,
         text: "While my journey has been marked by academic achievements and a profound interest in technology, there is an uncharted territory I am eager to explore—entrepreneurship. While my current focus lies in refining my skills in biomedical engineering, web, and app design, the prospect of entrepreneurship beckons me. The idea of creating something from the ground up, navigating the challenges of business, and contributing to the innovation ecosystem resonates with a passion that is still in its infancy. As I continue to grow and evolve, I look forward to nurturing this budding interest, exploring the dynamic world of entrepreneurship, and uncovering the possibilities it holds for my future endeavors."
       },
@@ -28,7 +27,7 @@ export default function AboutMe () {
       }
     ]
     return (
-        <div className="contentContainer">
+        <div className="flex flex-col lg:flex-row">
             <TextDisplayer text ={paragraphs}/>
         </div>
     )
