@@ -21,7 +21,7 @@ export default function Header() {
     }
     if (!isOpen) {
         return (
-            <div id='header' className="flex fixed top-0 left-0 z-50 right-0  h-24 items-center justify-between px-16 text-white">
+            <div id='header' className="flex fixed top-0 left-0 z-50 right-0  h-24 items-center justify-between px-16 text-white bg-customBackground-default">
                 <p className="font-medium text-2xl lg:text-3xl">Guillermo.</p>
                 <nav className='flex w-5/12 justify-end'>
                     <Bars3Icon className={`burgerMenuIcon lg:hidden size-8`} onClick={handleClick}></Bars3Icon>
@@ -38,7 +38,7 @@ export default function Header() {
         )
     } else if (isOpen) {
         return (
-            <div id="smallNavHeader" className="flex flex-col z-100 items-center justify-center h-full w-full fixed bg-bgstandar ">
+            <div id="smallNavHeader" className="flex flex-col z-100 items-center justify-center h-full w-full fixed bg-customBackground-default ">
                 <div className='flex flex-col items-center justify-center h-full w-full mb-24'>
                 <div>
                     <Bars3Icon className={`burgerMenuIcon lg:hidden size-10 text-white`} onClick={handleClick}></Bars3Icon>

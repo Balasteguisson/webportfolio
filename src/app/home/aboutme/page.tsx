@@ -27,7 +27,7 @@ export default function AboutMe () {
       }
     ]
     return (
-        <div className="flex flex-col lg:flex-row">
+        <div className="min-h-screen pt-24 w-full flex flex-col lg:flex-row bg-yellow-100">
             <TextDisplayer text ={paragraphs}/>
         </div>
     )
