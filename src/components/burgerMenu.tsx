@@ -1,6 +1,4 @@
 import React, { useState } from 'react'
-import { usePathname } from 'next/navigation'
-import Link from 'next/link'
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 
 export const pages = [
@@ -16,7 +14,6 @@ const BurgerMenu = () => {
         setIsOpen(!isOpen)
         console.log(isOpen)
     }
-    const pathName = usePathname()
 
     return (
         
