@@ -10,6 +10,7 @@ export default function Header() {
     const pages = [
         { name: 'Home', href: '/home' },
         { name: 'About me', href: '/home/aboutme' },
+        { name: 'Career', href:'/home/career'},
         { name: 'Portfolio', href: '/home/portfolio' },
         { name: 'Contact', href: '/home/contact' }
     ]
@@ -23,7 +24,7 @@ export default function Header() {
         return (
             <div id='header' className="flex fixed top-0 left-0 z-50 right-0  h-24 items-center justify-between px-16 text-white bg-customBackground-default">
                 <p className="font-medium text-2xl lg:text-3xl">Guillermo.</p>
-                <nav className='flex w-5/12 justify-end'>
+                <nav className='flex w-6/12 justify-end'>
                     <Bars3Icon className={`burgerMenuIcon lg:hidden size-8`} onClick={handleClick}></Bars3Icon>
                     <nav className="lg:flex hidden w-full justify-between items-center text-lg font-medium">
                         {pages.map((page) => {

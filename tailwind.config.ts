@@ -19,6 +19,9 @@ const config: Config = {
       },
       minHeight: {
         'bodyCalc': 'calc(100vh-6rem)'
+      },
+      boxShadow: {
+        '3xl': '0 25px 50px -12px rgba(0, 0, 0, 0.75)'
       }
     }
   },

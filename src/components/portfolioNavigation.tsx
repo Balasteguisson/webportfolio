@@ -9,6 +9,7 @@ import { useState } from 'react'
 const pages = [
   { name: 'Home', href: '/home' },
   { name: 'About me', href: '/home/aboutme' },
+  { name: 'Career', href: '/home/career'},
   { name: 'Portfolio', href: '/home/portfolio' },
   { name: 'Contact', href: '/home/contact' }
 ]
