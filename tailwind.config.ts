@@ -22,6 +22,12 @@ const config: Config = {
       },
       boxShadow: {
         '3xl': '0 25px 50px -12px rgba(0, 0, 0, 0.75)'
+      },
+      borderWidth: {
+        'careerBorder': '0.2rem'
+      },
+      borderRadius: {
+        'careerBorder': '0.6rem'
       }
     }
   },
