@@ -30,7 +30,7 @@ const educationData = [
 const Career = () => {
     return (
         <>
-            <div id="careerPage" className="hidden min-h-screen pt-28 w-full flex text-white flex-col lg:flex-row mx-12 pb-6">
+            <div id="careerPage" className="min-h-screen pt-28 w-full flex text-white flex-col lg:flex-row mx-12 pb-6">
                 <div id="experienceColumn" className="lg:w-1/2  lg:mx-2 lg:mb-0 lg:overflow-y-auto mb-5">
                     <div id="experienceTitle" className="h-12  flex items-center px-6 text-2xl font-semibold">
                         Experience
@@ -61,7 +61,7 @@ const Career = () => {
                 </div>
 
             </div>
-            <div className="min-h-screen pt-28 w-full flex text-white items-center justify-center text-3xl mx-20 text-center">
+            <div className="min-h-screen pt-28 w-full hidden text-white items-center justify-center text-3xl mx-20 text-center">
                 This page is under construction, come back to it soon, please.
             </div>
         </>

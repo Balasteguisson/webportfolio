@@ -39,7 +39,7 @@ export default function Header() {
         )
     } else if (isOpen) {
         return (
-            <div id="smallNavHeader" className="flex flex-col z-100 items-center justify-center h-full w-full fixed bg-customBackground-default ">
+            <div id="smallNavHeader" className="flex flex-col z-50 items-center justify-center h-full w-full fixed bg-customBackground-default ">
                 <div className='flex flex-col items-center justify-center h-full w-full mb-24'>
                 <div>
                     <Bars3Icon className={`burgerMenuIcon lg:hidden size-10 text-white`} onClick={handleClick}></Bars3Icon>

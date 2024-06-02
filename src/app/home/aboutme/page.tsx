@@ -33,7 +33,8 @@ export default function AboutMe () {
         key: 5,
         title: 'My next steps',
         text: "While my journey has been marked by academic achievements and a profound interest in technology, there is an uncharted territory I am eager to explore—entrepreneurship. While my current focus lies in refining my skills in biomedical engineering, web, and app design, the prospect of entrepreneurship beckons me. The idea of creating something from the ground up, navigating the challenges of business, and contributing to the innovation ecosystem resonates with a passion that is still in its infancy. As I continue to grow and evolve, I look forward to nurturing this budding interest, exploring the dynamic world of entrepreneurship, and uncovering the possibilities it holds for my future endeavors.",
-        image: '/shoe.png'
+        image: '/shoe.png',
+        imagealt: 'Imagen de una huella'
       },
       {
         key: 6,
@@ -41,7 +42,7 @@ export default function AboutMe () {
       }
     ]
     return (
-        <div className="min-h-screen pt-24 w-full flex flex-col justify-center">
+        <div className="min-h-screen pt-24 flex flex-col justify-center max-w-full overflow-x-hidden">
             {paragraphs.map((paragraph) => {
               return ( 
                 <TextDisplayer key={paragraph.key} paragraph={paragraph}></TextDisplayer>
