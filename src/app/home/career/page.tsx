@@ -60,13 +60,23 @@ const educationData = [
         content: "Alicante's University",
         date: "2022-2023",
         ref: ""
+    },
+    {
+        key: "e3",
+        title: "English Language",
+        content: "Fluent"
+    },
+    {
+        key: "e4",
+        title: "Spanish Language",
+        content: "Native"
     }
 ]
 
 const Career = () => {
     return (
         <>
-            <div id="careerPage" className="min-h-screen pt-28 w-full flex flex-col items-center text-white mx-12 pb-20">
+            <div id="careerPage" className="min-h-screen pt-28 w-full flex flex-col items-center text-white lg:mx-12 mx-4 pb-20">
                 <h2 id="careerPageHeading" className="font-bold text-4xl mb-4">My Career <span className="text-text-hoverBlue">Path</span></h2>
                 <div id="careerPathRow" className="flex flex-col lg:flex-row gap-20">
                     <div id="experienceColumn" className="lg:w-1/2  lg:mx-2 lg:mb-0 lg:overflow-y-auto mb-5 flex-auto overflow-visible">

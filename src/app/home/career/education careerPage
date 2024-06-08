@@ -1,0 +1,6 @@
+education                           careerPage
+    education-row                     careerPathRow                    
+        education-colum                 educationColumn
+            education-box                   educationBox
+                education-content                  careerItem
+                    content                             Content
