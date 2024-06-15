@@ -1,11 +1,12 @@
 import '@/app/globals.css'
-import KnowledgeItem from '@/components/knowledgeItem'
+import TechRow from '@/components/techRow'
 const frontEndRow = [
   {
     key: "fe1",
     title: 'HTML',
     icon: '/techIcons/htmlIcon.png',
-    tonoCrom: 'html-center'
+    tonoCrom: 'html-center',
+    section: 'Frontend'
   },
   {
     key: "fe2",
@@ -38,7 +39,8 @@ const backEndRow = [
     key: "be1",
     title: "ExpressJS",
     icon: "/techIcons/expressjsIcon.png",
-    tonoCrom: "express-center"
+    tonoCrom: "express-center",
+    section: 'BackEnd'
   },
   {
     key: "be2",
@@ -71,7 +73,8 @@ const backEndRow = [
       key: "fw1",
       title: "Next.js",
       icon: "/techIcons/nextjsIcon.png",
-      tonoCrom: "nextjs-center"
+      tonoCrom: "nextjs-center",
+      section: 'Frameworks'
     },
     {
       key: "fw2",
@@ -86,13 +89,14 @@ const backEndRow = [
       key: "es1",
       title: "FHIR y HL7v2",
       icon: "/techIcons/fhirIcon.png",
-      tonoCrom: "fhir-center"
+      tonoCrom: "fhir-center",
+      section: 'Standards'
     },
     {
       key: "es3",
       title: "DICOM",
       icon: "/techIcons/dicomIcon.png",
-      tonoCrom: "dicom-center"
+      tonoCrom: "dicom-center",
     },
   ]
 
@@ -101,7 +105,8 @@ const backEndRow = [
       key: "ot1",
       title: "OpenShift",
       icon: "/techIcons/openshiftIcon.png",
-      tonoCrom: "openshift-center"
+      tonoCrom: "openshift-center",
+      section: 'Others'
     },
     {
       key: "ot2",
@@ -121,46 +126,13 @@ export default function Projects() {
   return (
     <div className="min-h-screen pt-24 w-full flex text-white flex-col items-center">
       <div className="font-bold text-4xl mb-4">What <span className='text-text-hoverBlue'>technologies</span> I can use?</div>
-      <div className=' flex w-full flex-col lg:flex-row justify-center'>
-        <div className='lg:w-1/2'>
-          <div id="frontendRow" className='flex flex-row justify-between my-8 flex-wrap'>{
-            frontEndRow.map((item) => {
-              return <KnowledgeItem icon={item.icon} key={item.key} title={item.title} tonoCrom={item.tonoCrom}/>
-            })
-          }
-          </div>
-          <div id="backEndRow" className="flex flex-row justify-between my-8 flex-wrap">
-            {
-              backEndRow.map((item) => {
-                return <KnowledgeItem icon={item.icon} key={item.key} title={item.title} tonoCrom={item.tonoCrom} />
-              })
-            }
-          </div>
-          
-          <div id="frameworksRow" className="flex flex-row justify-around my-8 flex-wrap">
-            {
-              frameworks.map((item) => {
-                return <KnowledgeItem icon={item.icon} key={item.key} title={item.title} tonoCrom={item.tonoCrom} />
-              })
-            }
-          </div>
-
-          <div id="estandaresRow" className="flex flex-row justify-around my-8 flex-wrap">
-            {
-              estandares.map((item) => {
-                return <KnowledgeItem icon={item.icon} key={item.key} title={item.title} tonoCrom={item.tonoCrom} />
-              })
-            }
-          </div>
-
-
-          <div id="otrosRow" className="flex flex-row justify-between my-8 flex-wrap">
-            {
-              otros.map((item) => {
-                return <KnowledgeItem icon={item.icon} key={item.key} title={item.title} tonoCrom={item.tonoCrom} />
-              })
-            }
-          </div>
+      <div className='flex w-full flex-col lg:flex-row justify-center lg:w-1/2'>
+        <div className='flex flex-col w-full mx-10'>
+          <TechRow content={frontEndRow}></TechRow>
+          <TechRow content={backEndRow}></TechRow>
+          <TechRow content={frameworks}></TechRow>
+          <TechRow content={estandares}></TechRow>
+          <TechRow content={otros}></TechRow>
           
 
 
