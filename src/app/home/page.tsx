@@ -12,7 +12,7 @@ config.autoAddCss = false
 
 
 export default function Aboutme() {
-    let presentacion = `Welcome to my digital space! Disciplined with both a college and master's degree in biomedical engineering, I'm passionate about technology and innovative solutions. My roots are grounded in biomedical engineering, and I'm specialized on the software field. I'm driven by a commitment to create robust, interoperable and optimized systems. Join me as I navigate the convergence of biomedical engineering and digital innovation.`
+    let presentacion = `Welcome to my digital space! Disciplined with both a college and master's degree in biomedical engineering, I'm passionate about technology and innovative solutions. My roots are grounded in biomedical engineering, and I'm specialized on the software field. I'm driven by a commitment to create robust, interoperable and optimized systems. Join me as I fuse biomedical engineering and digital innovation.`
 
     return (
         <div id="aboutmediv" className="min-h-screen pt-24 w-full flex flex-col lg:flex-row justify-between items-center text-white max-h-screen lg:overflow-hidden">

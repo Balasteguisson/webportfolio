@@ -28,7 +28,25 @@ const config: Config = {
       },
       borderRadius: {
         'careerBorder': '0.6rem'
-      }
+      },
+
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+      },
+      gradientColorStops:{
+        'html-center': '#E34F26',
+        'html-edge': 'transparent',
+        'css-center': '#1572B6',
+        'css-edge': 'transparent',
+        'js-center': '#F7DF1E',
+        'js-edge': 'transparent',
+        'react-center': '#0a3e4d',
+        'react-edge': 'transparent',
+        'react-native-center': '#61DAFB',
+        'react-native-edge': 'transparent',
+        'tailwind-center': '#38B2AC',
+        'tailwind-edge': 'transparent',
+      },
     }
   },
   plugins: [],
