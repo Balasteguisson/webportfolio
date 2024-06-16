@@ -127,7 +127,7 @@ export default function Projects() {
     <div className="min-h-screen pt-24 w-full flex text-white flex-col items-center">
       <div className="font-bold text-4xl mb-4">What <span className='text-text-hoverBlue'>technologies</span> I can use?</div>
       <div className='flex w-full flex-col lg:flex-row justify-center lg:w-1/2'>
-        <div className='flex flex-col w-full mx-10'>
+        <div className='flex flex-col w-full lg:mx-10 p-6 lg:p-0'>
           <TechRow content={frontEndRow}></TechRow>
           <TechRow content={backEndRow}></TechRow>
           <TechRow content={frameworks}></TechRow>
