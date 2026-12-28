@@ -369,7 +369,12 @@ main > section + section {
   max-width: 40em;
   color: var(--color-text-secondary);
 }
-.timeline h3 + p {
+.timeline .company {
+  margin-top: var(--space-1);
+  font: var(--type-headline);
+  color: var(--color-text-primary);
+}
+.timeline .company + p {
   margin-top: var(--space-2);
 }
 .timeline .period {
@@ -380,6 +385,7 @@ main > section + section {
   color: var(--color-gold);
 }
 .credentials {
+  align-items: start;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
   gap: var(--space-8) var(--space-6);
@@ -418,6 +424,14 @@ main > section + section {
 .row-date {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
+}
+
+@media (max-width: 599px) {
+  .credentials .row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
 }
 
 /* ---------- Projects ---------- */

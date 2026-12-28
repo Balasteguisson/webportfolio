@@ -26,7 +26,7 @@ export async function shareImage(content: Content, size: { width: number; height
           paddingLeft: 72
         }}
       >
-        <div style={{ fontSize: 30, color: '#E2B85C' }}>{content.hero.role}</div>
+        <div style={{ fontSize: 27, color: '#E2B85C' }}>{content.hero.role}</div>
         <div style={{ marginTop: 20, fontSize: 64, lineHeight: 1.1, letterSpacing: -2 }}>
           {content.hero.title}
         </div>

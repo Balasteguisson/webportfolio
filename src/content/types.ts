@@ -2,9 +2,21 @@ export type Locale = 'en' | 'es'
 
 export type SectionId = 'experience' | 'projects' | 'skills' | 'about' | 'contact'
 
-export type Job = { role: string; period: string; current?: boolean; summary: string }
+export type Job = {
+  role: string
+  company: string
+  period: string
+  current?: boolean
+  summary?: string
+}
 
-export type Credential = { title: string; issuer: string; date: string; url?: string }
+export type Credential = {
+  title: string
+  issuer: string
+  date?: string
+  note?: string
+  url?: string
+}
 
 export type Project = {
   id: 'gastos' | 'cdss' | 'phr'

@@ -2,9 +2,9 @@ import type { Content } from './types'
 
 export const en: Content = {
   meta: {
-    title: 'Guillermo Balastegui, biomedical software engineer',
+    title: 'Guillermo Balastegui, healthcare interoperability',
     description:
-      'Biomedical engineer specialised in software. I build integrations and applications that help healthcare systems work together.'
+      'Senior Technical Program Manager at Dexcom. Biomedical engineer, HL7 FHIR certified, making clinical data flow between healthcare systems.'
   },
   skip: 'Skip to content',
   nav: {
@@ -17,10 +17,10 @@ export const en: Content = {
   navLabel: 'Sections',
   languageLabel: 'Language',
   hero: {
-    role: 'Biomedical software engineer',
+    role: 'Senior Technical Program Manager at Dexcom',
     title: 'I help healthcare systems understand each other.',
     intro:
-      'I’m Guillermo, a biomedical engineer who specialised in software. I build robust, interoperable systems, from the integration engine to the screen a nurse uses.',
+      'I’m Guillermo, a biomedical engineer specialised in interoperability. I lead the technical side of connecting glucose sensor data with Spain’s regional health services, and I research how language models can translate between clinical vocabularies.',
     primary: 'Get in touch',
     secondary: 'See my projects',
     portraitAlt: 'Guillermo Balastegui looking up, wearing a white T-shirt and a backpack'
@@ -29,47 +29,71 @@ export const en: Content = {
     title: 'Experience',
     jobs: [
       {
-        role: 'Healthcare consultant',
-        period: '2023 – Present',
+        role: 'Senior Technical Program Manager',
+        company: 'Dexcom',
+        period: 'Aug 2026 – Present',
         current: true,
         summary:
-          'I run the integration engine: developing and maintaining Kafka connectors, streams and brokers, and building integrations with Camel K and Java.'
+          'I lead the technical side of Dexcom’s FHIR interoperability programme in Spain, which connects continuous glucose monitoring data with the health services of Valencia, Madrid, Extremadura and Murcia. I am their technical contact from kick-off to connection, and I align Market Access and Cybersecurity with the engineering teams in the US.'
+      },
+      {
+        role: 'Healthcare integration consultant',
+        company: 'TICH Consulting',
+        period: 'Feb 2026 – Aug 2026'
+      },
+      {
+        role: 'Healthcare consultant',
+        company: 'Minsait',
+        period: 'Sep 2023 – Feb 2026',
+        summary:
+          'Ran the integration engine: developed and maintained Kafka connectors, streams and brokers, and built integrations with Camel K and Java.'
       },
       {
         role: 'Implementation consultant and analyst',
-        period: '2022 – 2023',
+        company: 'Futurs',
+        period: 'Oct 2022 – Sep 2023',
         summary:
-          'Tested software and trained medical staff, wrote SQL for HIS, LIS, PACS and Mirth systems, supported application migrations and the move from ICD-9 to ICD-10, and automated system procedures.'
+          'Took part in application migrations and rollouts, trained medical staff, managed databases for HIS, LIS and PACS systems, worked on the move from ICD‑9 to ICD‑10 and automated procedures.'
       },
       {
         role: 'Business intelligence trainee',
-        period: '2023',
+        company: 'Futurs',
+        period: 'Apr 2023 – Jul 2023',
         summary:
           'Developed and validated SQL procedures and SSIS packages, and built Power BI models.'
       },
       {
         role: 'Technical specialist',
-        period: '2022',
+        company: 'University of Alicante',
+        period: 'Jul 2022 – Oct 2022',
         summary:
           'Developed a digital training programme for nurses as part of the Spanish team in a project with other European universities. Directed the scenario recordings and analysed how the project spread on social media.'
       },
       {
         role: 'Biomedical software engineering intern',
-        period: '2021 – 2022',
+        company: 'HLA Vistahermosa hospital',
+        period: 'Jul 2021 – Jun 2022',
         summary:
           'Built a multi-platform decision support application for prescribing to chronic patients, together with hospital nurses: interface, SQL database, Node.js application and AI-assisted prescription.'
       },
       {
         role: 'Biomedical engineering intern',
-        period: '2021',
+        company: 'University of Alicante',
+        period: 'Feb 2021 – Jun 2021',
         summary:
-          'Worked out where to place motion and EMG sensors on the arm, and wrote the MATLAB and Python software that processes their signals.'
+          'Joined the biomechanics team of the ARMIA project. Measured arm movement and muscle activity with inertial and EMG sensors, and wrote the MATLAB and Python software that processes their signals.'
       }
     ]
   },
   education: {
     title: 'Education',
     items: [
+      {
+        title: 'PhD in Computer Science',
+        issuer: 'University of Alicante',
+        date: '2025 – Present',
+        note: 'Adapting large language models to translate between clinical ontologies'
+      },
       {
         title: 'Master’s degree in Biomedical Engineering',
         issuer: 'Universidad Internacional de Valencia',
@@ -82,7 +106,12 @@ export const en: Content = {
       }
     ]
   },
-  certifications: { title: 'Certifications', items: [] },
+  certifications: {
+    title: 'Certifications',
+    items: [
+      { title: 'HL7 FHIR Implementer: Foundational Certification', issuer: 'HL7 International' }
+    ]
+  },
   projects: {
     title: 'Projects',
     items: [
@@ -127,8 +156,9 @@ export const en: Content = {
     title: 'Skills',
     intro: 'Clinical standards on one side, modern software on the other. I work where they meet.',
     groups: [
-      { name: 'Healthcare standards', items: ['FHIR', 'HL7 v2', 'DICOM'] },
-      { name: 'Back end', items: ['Java', 'Kafka', 'Node.js', 'Express', 'MySQL'] },
+      { name: 'Healthcare standards', items: ['FHIR', 'HL7 v2', 'DICOM', 'SNOMED CT', 'ICD-10'] },
+      { name: 'Data and AI', items: ['Generative AI', 'ETL', 'SQL', 'Python', 'Power BI'] },
+      { name: 'Back end', items: ['Java', 'Kafka', 'Camel K', 'Node.js', 'Express', 'MySQL'] },
       {
         name: 'Front end',
         items: ['React', 'Next.js', 'Expo', 'JavaScript', 'Tailwind CSS', 'HTML', 'CSS']
@@ -140,8 +170,9 @@ export const en: Content = {
     title: 'About me',
     paragraphs: [
       'I grew up in Spain, between the north and the Mediterranean coast. Technology caught me early, and biomedical engineering gave it a purpose.',
+      'I’m also working on a PhD about adapting large language models to translate between SNOMED, ICD and local catalogues, the kind of mapping interoperability depends on.',
       'Away from the screen I like team sports for their strategy, and lifting for the feeling of getting a little better every time.',
-      'I’m also curious about entrepreneurship: creating something from the ground up and seeing it be useful.'
+      'I’m curious about entrepreneurship: creating something from the ground up and seeing it be useful.'
     ],
     languagesTitle: 'Languages',
     languages: [
@@ -151,7 +182,7 @@ export const en: Content = {
   },
   contact: {
     title: 'Let’s talk',
-    text: 'If you’re building something in healthcare, or you think I’d fit in your team, write to me.',
+    text: 'If you’re working on health interoperability or clinical AI, or you think I’d fit in your team, write to me.',
     copy: 'Copy address',
     copied: 'Address copied',
     write: 'Write an email'

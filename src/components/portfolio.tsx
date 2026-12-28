@@ -48,8 +48,9 @@ function Credentials({ title, items }: { title: string; items: Credential[] }) {
                 {item.url ? <a href={item.url}>{item.title}</a> : item.title}
               </span>
               <span className="row-sub">{item.issuer}</span>
+              {item.note && <span className="row-sub">{item.note}</span>}
             </span>
-            <span className="row-date">{item.date}</span>
+            {item.date && <span className="row-date">{item.date}</span>}
           </li>
         ))}
       </ul>
@@ -99,11 +100,12 @@ export function Portfolio({ content, locale }: { content: Content; locale: Local
           <h2>{experience.title}</h2>
           <ol className="timeline">
             {experience.jobs.map((job) => (
-              <li key={job.role} className={job.current ? 'current' : undefined}>
+              <li key={job.period} className={job.current ? 'current' : undefined}>
                 <p className="period">{job.period}</p>
                 <div>
                   <h3>{job.role}</h3>
-                  <p>{job.summary}</p>
+                  <p className="company">{job.company}</p>
+                  {job.summary && <p>{job.summary}</p>}
                 </div>
               </li>
             ))}

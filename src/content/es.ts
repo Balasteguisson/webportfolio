@@ -2,9 +2,9 @@ import type { Content } from './types'
 
 export const es: Content = {
   meta: {
-    title: 'Guillermo Balastegui, ingeniero de software biomédico',
+    title: 'Guillermo Balastegui, interoperabilidad sanitaria',
     description:
-      'Ingeniero biomédico especializado en software. Desarrollo integraciones y aplicaciones para que los sistemas sanitarios trabajen juntos.'
+      'Senior Technical Program Manager en Dexcom. Ingeniero biomédico con certificación HL7 FHIR: consigo que los datos clínicos circulen entre sistemas sanitarios.'
   },
   skip: 'Saltar al contenido',
   nav: {
@@ -17,10 +17,10 @@ export const es: Content = {
   navLabel: 'Secciones',
   languageLabel: 'Idioma',
   hero: {
-    role: 'Ingeniero de software biomédico',
+    role: 'Senior Technical Program Manager en Dexcom',
     title: 'Ayudo a que los sistemas sanitarios se entiendan.',
     intro:
-      'Soy Guillermo, ingeniero biomédico especializado en software. Desarrollo sistemas robustos e interoperables, desde el motor de integración hasta la pantalla que usa una enfermera.',
+      'Soy Guillermo, ingeniero biomédico especializado en interoperabilidad. Dirijo la parte técnica de conectar los datos de sensores de glucosa con los servicios de salud autonómicos, e investigo cómo los modelos de lenguaje pueden traducir entre vocabularios clínicos.',
     primary: 'Contactar',
     secondary: 'Ver mis proyectos',
     portraitAlt: 'Guillermo Balastegui mirando hacia arriba, con camiseta blanca y mochila'
@@ -29,47 +29,71 @@ export const es: Content = {
     title: 'Experiencia',
     jobs: [
       {
-        role: 'Consultor de sistemas sanitarios',
-        period: '2023 – Actualidad',
+        role: 'Senior Technical Program Manager',
+        company: 'Dexcom',
+        period: 'ago 2026 – actualidad',
         current: true,
         summary:
-          'Gestiono el motor de integración: desarrollo y mantengo conectores, streams y brokers de Kafka, y creo integraciones con Camel K y Java.'
+          'Dirijo la parte técnica del programa de interoperabilidad FHIR de Dexcom en España, que conecta los datos de monitorización continua de glucosa con los servicios de salud de la Comunitat Valenciana, Madrid, Extremadura y Murcia. Soy su contacto técnico desde el arranque hasta la conexión, y coordino a Market Access y ciberseguridad con los equipos de ingeniería de EE. UU.'
+      },
+      {
+        role: 'Consultor de integraciones médicas',
+        company: 'TICH Consulting',
+        period: 'feb 2026 – ago 2026'
+      },
+      {
+        role: 'Consultor de sanidad',
+        company: 'Minsait',
+        period: 'sept 2023 – feb 2026',
+        summary:
+          'Gestioné el motor de integración: desarrollé y mantuve conectores, streams y brokers de Kafka, y creé integraciones con Camel K y Java.'
       },
       {
         role: 'Consultor de implantación y analista',
-        period: '2022 – 2023',
+        company: 'Futurs',
+        period: 'oct 2022 – sept 2023',
         summary:
-          'Probé software y formé a personal sanitario, escribí consultas SQL para sistemas HIS, LIS, PACS y Mirth, participé en migraciones y en el paso de CIE-9 a CIE-10, y automaticé procedimientos.'
+          'Participé en migraciones e implantaciones de aplicaciones, formé a personal sanitario, gestioné bases de datos de sistemas HIS, LIS y PACS, trabajé en el paso de CIE‑9 a CIE‑10 y automaticé procedimientos.'
       },
       {
         role: 'Prácticas en business intelligence',
-        period: '2023',
+        company: 'Futurs',
+        period: 'abr 2023 – jul 2023',
         summary:
           'Desarrollé y validé procedimientos SQL y paquetes SSIS, y construí modelos de Power BI.'
       },
       {
         role: 'Especialista técnico',
-        period: '2022',
+        company: 'Universidad de Alicante',
+        period: 'jul 2022 – oct 2022',
         summary:
           'Desarrollé un programa de formación digital para enfermería en el equipo español de un proyecto con otras universidades europeas. Dirigí la grabación de los escenarios y analicé la difusión en redes sociales.'
       },
       {
         role: 'Prácticas en ingeniería de software biomédico',
-        period: '2021 – 2022',
+        company: 'Hospital HLA Vistahermosa',
+        period: 'jul 2021 – jun 2022',
         summary:
           'Creé, junto a enfermeras de hospital, una aplicación multiplataforma de ayuda a la prescripción para pacientes crónicos: interfaz, base de datos SQL, aplicación en Node.js y prescripción asistida por IA.'
       },
       {
         role: 'Prácticas en ingeniería biomédica',
-        period: '2021',
+        company: 'Universidad de Alicante',
+        period: 'feb 2021 – jun 2021',
         summary:
-          'Estudié dónde colocar sensores de movimiento y EMG en el brazo, y escribí en MATLAB y Python el software que procesa sus señales.'
+          'Formé parte del equipo de biomecánica del proyecto ARMIA. Medí el movimiento y la actividad muscular del brazo con sensores inerciales y EMG, y escribí en MATLAB y Python el software que procesa sus señales.'
       }
     ]
   },
   education: {
     title: 'Formación',
     items: [
+      {
+        title: 'Doctorado en Ingeniería Informática',
+        issuer: 'Universidad de Alicante',
+        date: '2025 – actualidad',
+        note: 'Adaptación de modelos de lenguaje para traducir entre ontologías clínicas'
+      },
       {
         title: 'Máster en Ingeniería Biomédica',
         issuer: 'Universidad Internacional de Valencia',
@@ -82,7 +106,12 @@ export const es: Content = {
       }
     ]
   },
-  certifications: { title: 'Certificaciones', items: [] },
+  certifications: {
+    title: 'Certificaciones',
+    items: [
+      { title: 'HL7 FHIR Implementer: Foundational Certification', issuer: 'HL7 International' }
+    ]
+  },
   projects: {
     title: 'Proyectos',
     items: [
@@ -127,8 +156,9 @@ export const es: Content = {
     title: 'Habilidades',
     intro: 'Estándares clínicos a un lado, software moderno al otro. Trabajo donde se encuentran.',
     groups: [
-      { name: 'Estándares sanitarios', items: ['FHIR', 'HL7 v2', 'DICOM'] },
-      { name: 'Back end', items: ['Java', 'Kafka', 'Node.js', 'Express', 'MySQL'] },
+      { name: 'Estándares sanitarios', items: ['FHIR', 'HL7 v2', 'DICOM', 'SNOMED CT', 'CIE-10'] },
+      { name: 'Datos e IA', items: ['IA generativa', 'ETL', 'SQL', 'Python', 'Power BI'] },
+      { name: 'Back end', items: ['Java', 'Kafka', 'Camel K', 'Node.js', 'Express', 'MySQL'] },
       {
         name: 'Front end',
         items: ['React', 'Next.js', 'Expo', 'JavaScript', 'Tailwind CSS', 'HTML', 'CSS']
@@ -140,8 +170,9 @@ export const es: Content = {
     title: 'Sobre mí',
     paragraphs: [
       'Crecí en España, entre el norte y la costa mediterránea. La tecnología me atrapó pronto, y la ingeniería biomédica le dio un propósito.',
+      'También hago un doctorado sobre cómo adaptar grandes modelos de lenguaje para traducir entre SNOMED, CIE y catálogos locales, la correspondencia de la que depende la interoperabilidad.',
       'Lejos de la pantalla me gustan los deportes de equipo por su estrategia, y las pesas por la sensación de mejorar un poco cada vez.',
-      'También me atrae el emprendimiento: crear algo desde cero y ver que resulta útil.'
+      'Me atrae el emprendimiento: crear algo desde cero y ver que resulta útil.'
     ],
     languagesTitle: 'Idiomas',
     languages: [
@@ -151,7 +182,7 @@ export const es: Content = {
   },
   contact: {
     title: 'Hablemos',
-    text: 'Si estás construyendo algo en sanidad, o crees que encajaría en tu equipo, escríbeme.',
+    text: 'Si trabajas en interoperabilidad sanitaria o IA clínica, o crees que encajaría en tu equipo, escríbeme.',
     copy: 'Copiar dirección',
     copied: 'Dirección copiada',
     write: 'Escribir un correo'
