@@ -446,10 +446,34 @@ main > section + section {
   border-radius: var(--radius-small);
   box-shadow: 0 8px 28px rgb(0 0 0 / 0.14);
 }
-.shots.phr img {
+.phr .shots img {
   width: calc(50% - var(--space-2));
   max-width: 200px;
   border-radius: 20px;
+}
+.gastos .shots img {
+  width: calc((100% - 2 * var(--space-4)) / 3);
+  max-width: 220px;
+  border-radius: 20px;
+}
+/* Two screens on a phone: three would be too small to read. */
+@media (max-width: 599px) {
+  .gastos .shots img {
+    width: calc(50% - var(--space-2));
+  }
+  .gastos .shots img:nth-child(n + 5) {
+    display: none;
+  }
+}
+@media (prefers-color-scheme: light) {
+  .shots .only-dark {
+    display: none;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  .shots .only-light {
+    display: none;
+  }
 }
 .project-text {
   display: flex;
@@ -583,13 +607,28 @@ main > section + section {
   .projects {
     grid-template-columns: 1fr 1fr;
   }
+  .project.gastos {
+    grid-column: 1 / -1;
+    flex-direction: row-reverse;
+  }
+  .project.gastos .shots {
+    flex: 1.7;
+    height: auto;
+  }
+  .project.gastos .project-text {
+    justify-content: center;
+    padding: var(--space-8);
+  }
+  .project.gastos .tags {
+    margin-top: 0;
+  }
   .shots {
     height: 340px;
   }
-  .shots.phr {
+  .phr .shots {
     align-items: flex-start;
     padding-bottom: 0;
-    overflow: hidden;
+    overflow: clip;
   }
   .about {
     grid-template-columns: 1.4fr 1fr;

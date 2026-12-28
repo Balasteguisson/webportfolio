@@ -87,6 +87,19 @@ export const en: Content = {
     title: 'Projects',
     items: [
       {
+        id: 'gastos',
+        kind: 'Personal project, iPhone web app',
+        title: 'Gastos, an expense tracker that fills itself in',
+        summary:
+          'Pay with Apple Pay and the expense is recorded on its own. The app shows what is left to spend this month, warns before a budget runs out and follows accounts and investments. Data is encrypted and people sign in with Face ID. I designed it with AURA, my own design system, which this site uses too.',
+        tags: ['React', 'Node.js', 'SQLite', 'PWA', 'Passkeys'],
+        imageAlt: [
+          'Home screen with the money left this month and each category’s budget',
+          'Spending over the month compared with the ideal pace',
+          'List of expenses recorded automatically, by day'
+        ]
+      },
+      {
         id: 'cdss',
         kind: 'Web application',
         title: 'Clinical decision support system',

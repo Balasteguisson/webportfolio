@@ -7,7 +7,7 @@ export type Job = { role: string; period: string; current?: boolean; summary: st
 export type Credential = { title: string; issuer: string; date: string; url?: string }
 
 export type Project = {
-  id: 'cdss' | 'phr'
+  id: 'gastos' | 'cdss' | 'phr'
   kind: string
   title: string
   summary: string

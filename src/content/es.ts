@@ -87,6 +87,19 @@ export const es: Content = {
     title: 'Proyectos',
     items: [
       {
+        id: 'gastos',
+        kind: 'Proyecto personal, aplicación web para iPhone',
+        title: 'Gastos, una app que se rellena sola',
+        summary:
+          'Pagas con Apple Pay y el gasto queda registrado. La app muestra cuánto te queda este mes, avisa antes de agotar un presupuesto y sigue tus cuentas e inversiones. Los datos van cifrados y se entra con Face ID. La diseñé con AURA, mi propio sistema de diseño, que también usa esta web.',
+        tags: ['React', 'Node.js', 'SQLite', 'PWA', 'Passkeys'],
+        imageAlt: [
+          'Pantalla de inicio con lo que queda este mes y el presupuesto por categoría',
+          'Gasto a lo largo del mes comparado con el ritmo ideal',
+          'Lista por días de los gastos registrados automáticamente'
+        ]
+      },
+      {
         id: 'cdss',
         kind: 'Aplicación web',
         title: 'Sistema de ayuda a la decisión clínica',

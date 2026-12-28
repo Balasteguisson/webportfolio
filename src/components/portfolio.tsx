@@ -1,4 +1,11 @@
+import { Fragment } from 'react'
 import Image, { type StaticImageData } from 'next/image'
+import gastosHomeDark from '../../public/gastos/home-dark.png'
+import gastosHome from '../../public/gastos/home-light.png'
+import gastosPeriodsDark from '../../public/gastos/periods-dark.png'
+import gastosPeriods from '../../public/gastos/periods-light.png'
+import gastosListDark from '../../public/gastos/tx-dark.png'
+import gastosList from '../../public/gastos/tx-light.png'
 import cdss from '../../public/cdss.png'
 import phrAdd from '../../public/phr-add.png'
 import phrList from '../../public/phr-list.png'
@@ -9,9 +16,23 @@ import { CopyEmail } from './copy-email'
 import { Icon } from './icon'
 import { Nav } from './nav'
 
-const screenshots: Record<Project['id'], StaticImageData[]> = {
-  cdss: [cdss],
-  phr: [phrList, phrAdd]
+/** `dark` is the same screen in dark mode, shown when the visitor's device uses it. */
+type Screenshot = { light: StaticImageData; dark?: StaticImageData }
+
+const screenshots: Record<Project['id'], Screenshot[]> = {
+  gastos: [
+    { light: gastosHome, dark: gastosHomeDark },
+    { light: gastosPeriods, dark: gastosPeriodsDark },
+    { light: gastosList, dark: gastosListDark }
+  ],
+  cdss: [{ light: cdss }],
+  phr: [{ light: phrList }, { light: phrAdd }]
+}
+
+const shotSizes: Record<Project['id'], string> = {
+  gastos: '(min-width: 900px) 220px, 45vw',
+  cdss: '(min-width: 900px) 560px, 90vw',
+  phr: '200px'
 }
 
 function Credentials({ title, items }: { title: string; items: Credential[] }) {
@@ -97,15 +118,25 @@ export function Portfolio({ content, locale }: { content: Content; locale: Local
           <h2>{projects.title}</h2>
           <div className="projects">
             {projects.items.map((project) => (
-              <article key={project.id} className="project">
-                <div className={`shots ${project.id}`}>
-                  {screenshots[project.id].map((image, i) => (
-                    <Image
-                      key={image.src}
-                      src={image}
-                      alt={project.imageAlt[i]}
-                      sizes="(min-width: 900px) 560px, 90vw"
-                    />
+              <article key={project.id} className={`project ${project.id}`}>
+                <div className="shots">
+                  {screenshots[project.id].map(({ light, dark }, i) => (
+                    <Fragment key={light.src}>
+                      <Image
+                        className={dark && 'only-light'}
+                        src={light}
+                        alt={project.imageAlt[i]}
+                        sizes={shotSizes[project.id]}
+                      />
+                      {dark && (
+                        <Image
+                          className="only-dark"
+                          src={dark}
+                          alt={project.imageAlt[i]}
+                          sizes={shotSizes[project.id]}
+                        />
+                      )}
+                    </Fragment>
                   ))}
                 </div>
                 <div className="project-text">
