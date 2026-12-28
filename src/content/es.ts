@@ -37,9 +37,11 @@ export const es: Content = {
           'Dirijo la parte técnica del programa de interoperabilidad FHIR de Dexcom en España, que conecta los datos de monitorización continua de glucosa con los servicios de salud de la Comunitat Valenciana, Madrid, Extremadura y Murcia. Soy su contacto técnico desde el arranque hasta la conexión, y coordino a Market Access y ciberseguridad con los equipos de ingeniería de EE. UU.'
       },
       {
-        role: 'Consultor de integraciones médicas',
+        role: 'Consultor sénior de integraciones clínicas',
         company: 'TICH Consulting',
-        period: 'feb 2026 – ago 2026'
+        period: 'feb 2026 – ago 2026',
+        summary:
+          'Dirigí integraciones de datos sanitarios desde los requisitos hasta producción, entre clientes, proveedores y el equipo de desarrollo. Entregué tres completas, con unos 20 canales de Mirth Connect sobre HL7 v2, FHIR y API REST, y tutoricé a un perfil júnior.'
       },
       {
         role: 'Consultor de sanidad',
