@@ -37,9 +37,11 @@ export const en: Content = {
           'I lead the technical side of Dexcom’s FHIR interoperability programme in Spain, which connects continuous glucose monitoring data with the health services of Valencia, Madrid, Extremadura and Murcia. I am their technical contact from kick-off to connection, and I align Market Access and Cybersecurity with the engineering teams in the US.'
       },
       {
-        role: 'Healthcare integration consultant',
+        role: 'Senior clinical integration consultant',
         company: 'TICH Consulting',
-        period: 'Feb 2026 – Aug 2026'
+        period: 'Feb 2026 – Aug 2026',
+        summary:
+          'Led healthcare data integrations from requirements to production, between clients, vendors and the development team. Delivered three end to end, with around 20 Mirth Connect channels over HL7 v2, FHIR and REST APIs, and mentored a junior engineer.'
       },
       {
         role: 'Healthcare consultant',
